@@ -36,7 +36,7 @@ No complicated backend or unnecessary accounts.
 
 Developed for **مسابقة إبداع وطموح 2027**.
 
-**Project Author:** [Your Name]
+**Project Author:** Omar Hossam
 
 **Participant Information:**
 - Name: Omar Hossam Eldin Ahmed Bakr
@@ -45,7 +45,7 @@ Developed for **مسابقة إبداع وطموح 2027**.
 - Grade: 12
 - Educational Administration: Central
 
-[omarhossam.dev](https://www.omarhossam.dev)
+[Personal Website](omarhossam.dev)
 
 ## 🔐 Trust & Privacy
 
