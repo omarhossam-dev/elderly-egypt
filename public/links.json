@@ -1,0 +1,79 @@
+
+{
+  "gov": [
+    {
+      "name": "وزارة التربية والتعليم",
+      "url": "https://moe.gov.eg",
+      "facebook": "https://www.facebook.com/egypt.moe",
+      "verified": true,
+      "keywords": ["التعليم", "المدارس", "الطلاب", "الامتحانات"]
+    }
+  ],
+  "news": [
+    {
+      "name": "وكالة أنباء الشرق الأوسط",
+      "url": "https://www.ena.eg",
+      "facebook": null,
+      "verified": false,
+      "keywords": ["الأخبار", "الصحافة", "الأحداث"]
+    }
+  ],
+  "services": [
+    {
+      "name": "وزارة الكهرباء والطاقة المتجددة",
+      "url": "https://www.moee.gov.eg",
+      "facebook": null,
+      "verified": false,
+      "keywords": ["الكهرباء", "الفواتير", "العداد", "انقطاع الكهرباء"]
+    }
+  ],
+  "health": [
+    {
+      "name": "وزارة الصحة والسكان",
+      "url": "https://www.mohp.gov.eg",
+      "facebook": null,
+      "verified": false,
+      "keywords": ["الصحة", "المستشفيات", "العلاج", "التطعيمات"]
+    }
+  ],
+  "education": [
+    {
+      "name": "وزارة التعليم العالي",
+      "url": "https://www.mohesr.gov.eg",
+      "facebook": null,
+      "verified": false,
+      "keywords": ["الجامعات", "التنسيق", "الكليات", "الطلاب"]
+    }
+  ],
+  "civil": [
+    {
+      "name": "مصلحة الأحوال المدنية",
+      "url": "https://www.civil.gov.eg",
+      "facebook": null,
+      "verified": false,
+      "keywords": ["بطاقة الرقم القومي", "شهادة الميلاد", "شهادة الوفاة"]
+    }
+  ],
+  "emergency": [
+    {
+      "type": "phone",
+      "name": "الشرطة",
+      "number": "122",
+      "keywords": ["الشرطة", "النجدة", "بلاغ"]
+    },
+    {
+      "type": "phone",
+      "name": "الإسعاف",
+      "number": "123",
+      "keywords": ["الإسعاف", "طوارئ", "حالة مرضية"]
+    },
+    {
+      "type": "link",
+      "name": "وزارة الداخلية",
+      "url": "https://www.moi.gov.eg",
+      "facebook": null,
+      "verified": false,
+      "keywords": ["الداخلية", "الشرطة", "الخدمات الأمنية"]
+    }
+  ]
+}

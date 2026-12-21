@@ -1,0 +1,150 @@
+
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="theme-color" content="#f8f7f3">
+  <meta name="description" content="دليل أصحاب الوقار - دليل مبسط للوصول إلى الروابط الحكومية المصرية الرسمية بأمان.">
+
+  <title>دليل أصحاب الوقار 🇪🇬</title>
+
+  <!-- Arabic-friendly Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">تخطي إلى المحتوى الرئيسي</a>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="hero-flag" aria-hidden="true">🇪🇬 🤍</span>
+
+      <h1>دليل أصحاب الوقار</h1>
+
+      <p class="hero-description">
+        كل الروابط الرسمية في مكان واحد...
+        <br>
+        عشان توصل للمعلومة الصح بأمان وسهولة.
+      </p>
+
+      <a href="./guides/" class="btn btn-guides">
+        <span aria-hidden="true">📘</span>
+        الإرشادات البسيطة
+      </a>
+    </div>
+  </header>
+
+  <main id="main" class="site-main">
+
+    <section class="search-section" aria-labelledby="search-title">
+      <h2 id="search-title">بتدور على إيه؟ 🔎</h2>
+
+      <label for="search-input" class="visually-hidden">
+        ابحث عن جهة حكومية أو خدمة أو رقم طوارئ
+      </label>
+
+      <div class="search-wrapper">
+        <span aria-hidden="true" class="search-icon">⌕</span>
+
+        <input
+          type="search"
+          id="search-input"
+          placeholder="مثلاً: المعاشات، الكهرباء، الصحة..."
+          autocomplete="off"
+          enterkeyhint="search"
+          aria-describedby="search-help"
+        >
+
+        <button
+          type="button"
+          id="clear-search"
+          class="clear-search"
+          aria-label="مسح البحث"
+          hidden
+        >
+          ✕
+        </button>
+      </div>
+
+      <p id="search-help" class="search-help">
+        اكتب اسم الخدمة أو الجهة اللي بتدور عليها.
+      </p>
+
+      <p
+        id="search-status"
+        class="search-status"
+        role="status"
+        aria-live="polite"
+        aria-atomic="true"
+      ></p>
+    </section>
+
+    <section class="link-groups" aria-label="دليل الروابط">
+
+      <h2 class="section-title">اختار القسم المناسب ليك</h2>
+
+      <section class="link-group" id="gov" aria-labelledby="gov-title">
+        <h3 id="gov-title"><span aria-hidden="true">🏛️</span> الجهات الحكومية</h3>
+        <ul class="link-list" data-group="gov"></ul>
+      </section>
+
+      <section class="link-group" id="news" aria-labelledby="news-title">
+        <h3 id="news-title"><span aria-hidden="true">📰</span> قنوات الأخبار</h3>
+        <ul class="link-list" data-group="news"></ul>
+      </section>
+
+      <section class="link-group" id="services" aria-labelledby="services-title">
+        <h3 id="services-title"><span aria-hidden="true">⚡</span> الخدمات والمرافق</h3>
+        <ul class="link-list" data-group="services"></ul>
+      </section>
+
+      <section class="link-group" id="health" aria-labelledby="health-title">
+        <h3 id="health-title"><span aria-hidden="true">🏥</span> الصحة</h3>
+        <ul class="link-list" data-group="health"></ul>
+      </section>
+
+      <section class="link-group" id="education" aria-labelledby="education-title">
+        <h3 id="education-title"><span aria-hidden="true">🎓</span> التعليم</h3>
+        <ul class="link-list" data-group="education"></ul>
+      </section>
+
+      <section class="link-group" id="civil" aria-labelledby="civil-title">
+        <h3 id="civil-title"><span aria-hidden="true">👤</span> الأحوال المدنية</h3>
+        <ul class="link-list" data-group="civil"></ul>
+      </section>
+
+      <section class="link-group" id="emergency" aria-labelledby="emergency-title">
+        <h3 id="emergency-title"><span aria-hidden="true">🆘</span> الأمان والطوارئ</h3>
+        <ul class="link-list" data-group="emergency"></ul>
+      </section>
+
+    </section>
+
+    <div id="empty-state" class="empty-state" hidden>
+      <span aria-hidden="true">🔍</span>
+      <h2>ملقيناش نتائج!</h2>
+      <p>جرب تكتب كلمة تانية أو تتأكد من الاسم.</p>
+    </div>
+
+    <noscript>
+      <p class="noscript-message">
+        من فضلك فعّل JavaScript عشان تقدر تستخدم دليل الروابط.
+      </p>
+    </noscript>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>صُنع بكل حب واحترام لأصحاب الوقار 🇪🇬🤍</p>
+    <p class="footer-small">هدفنا نوصل المعلومة الصح لكل الناس.</p>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
