@@ -33,6 +33,21 @@
   --cat-border: #d4d4d2;
   --cat-text: #1a1a1a;
   --cat-focus: #555;
+
+  /* Go to top button */
+  --gtt-btn-bg: rgba(45, 45, 45, 0.55);
+  --gtt-btn-bg-hover: rgba(45, 45, 45, 0.78);
+  --gtt-btn-bg-active: rgba(45, 45, 45, 0.92);
+  --gtt-btn-icon: #ffffff;
+  --gtt-btn-focus-ring: #1a1a1a;
+  --gtt-btn-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  --gtt-btn-shadow-hover: 0 4px 14px rgba(0, 0, 0, 0.35);
+  --gtt-btn-size: 3rem;          /* 48px — elderly-friendly touch target */
+  --gtt-btn-icon-size: 1.5rem;   /* 24px */
+  --gtt-btn-radius: 50%;
+  --gtt-btn-offset: 1rem;
+  --gtt-btn-z: 9999;
+  --gtt-btn-transition: 0.25s ease;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -59,56 +74,15 @@
     --cat-border: #444;
     --cat-text: #f2f2f2;
     --cat-focus: #aaa;
-  }
-}
 
-/* Categories list */
-.categories-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-  gap: 8px;
-}
-
-.categories-list a {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  padding: 10px 14px;
-  background: var(--cat-bg);
-  color: var(--cat-text);
-  border: 1px solid var(--cat-border);
-  border-radius: 8px;
-  text-decoration: none;
-  font-size: 15px;
-  font-weight: 600;
-  line-height: 1.3;
-  min-height: 44px;
-  transition: background .15s;
-}
-
-.categories-list a:hover {
-  background: var(--cat-bg-hover);
-}
-
-.categories-list a:focus-visible {
-  outline: 2px solid var(--cat-focus);
-  outline-offset: 2px;
-}
-
-@media (max-width: 480px) {
-  .categories-list {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 6px;
-  }
-  .categories-list a {
-    justify-content: center;
-    text-align: center;
-    padding: 8px 10px;
-    font-size: 13px;
-    min-height: 40px;
+    /* Go to top button */
+    --gtt-btn-bg: rgba(220, 220, 220, 0.45);
+    --gtt-btn-bg-hover: rgba(220, 220, 220, 0.68);
+    --gtt-btn-bg-active: rgba(220, 220, 220, 0.85);
+    --gtt-btn-icon: #1a1a1a;
+    --gtt-btn-focus-ring: #ffffff;
+    --gtt-btn-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    --gtt-btn-shadow-hover: 0 4px 14px rgba(0, 0, 0, 0.65);
   }
 }
 
@@ -182,7 +156,175 @@ a {
   outline-offset: 4px;
 }
 
+/* --- Button base --- */
+.gtt-btn {
+  position: fixed;
+  bottom: var(--gtt-btn-offset);
+  right: var(--gtt-btn-offset);
+  z-index: var(--gtt-btn-z);
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: var(--gtt-btn-size);
+  height: var(--gtt-btn-size);
+  padding: 0;
+  border: none;
+  border-radius: var(--gtt-btn-radius);
+
+  background-color: var(--gtt-btn-bg);
+  color: var(--gtt-btn-icon);
+  box-shadow: var(--gtt-btn-shadow);
+
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+
+  /* Hidden by default */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(0.75rem) scale(0.9);
+  transition:
+    opacity var(--gtt-btn-transition),
+    visibility var(--gtt-btn-transition),
+    transform var(--gtt-btn-transition),
+    background-color var(--gtt-btn-transition),
+    box-shadow var(--gtt-btn-transition);
+}
+
+/* Visible state (toggled by JS) */
+.gtt-btn.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+}
+
+/* Hover (pointer devices only) */
+@media (hover: hover) {
+  .gtt-btn.is-visible:hover {
+    background-color: var(--gtt-btn-bg-hover);
+    box-shadow: var(--gtt-btn-shadow-hover);
+    transform: translateY(-2px) scale(1.04);
+  }
+}
+
+/* Active / pressed */
+.gtt-btn.is-visible:active {
+  background-color: var(--gtt-btn-bg-active);
+  transform: translateY(0) scale(0.96);
+}
+
+/* Keyboard focus — high-visibility ring for accessibility */
+.gtt-btn:focus-visible {
+  outline: 3px solid var(--gtt-btn-focus-ring);
+  outline-offset: 3px;
+}
+
+/* Icon */
+.gtt-btn__icon {
+  width: var(--gtt-btn-icon-size);
+  height: var(--gtt-btn-icon-size);
+  display: block;
+  pointer-events: none;
+}
+
+/* --- Mobile-first responsive enhancements --- */
+@media (min-width: 48em) {
+  :root {
+    --gtt-btn-size: 3.25rem;       /* 52px on tablets+ */
+    --gtt-btn-offset: 1.5rem;
+  }
+}
+
+@media (min-width: 64em) {
+  :root {
+    --gtt-btn-size: 3.5rem;        /* 56px on desktop */
+    --gtt-btn-offset: 2rem;
+  }
+}
+
+/* --- Reduced motion --- */
+@media (prefers-reduced-motion: reduce) {
+  .gtt-btn {
+    transition: opacity 0.01ms, visibility 0.01ms;
+    transform: none !important;
+  }
+}
+
+/* --- Forced colors (Windows High Contrast) --- */
+@media (forced-colors: active) {
+  .gtt-btn {
+    border: 2px solid ButtonText;
+    background-color: ButtonFace;
+    color: ButtonText;
+  }
+  .gtt-btn:focus-visible {
+    outline-color: Highlight;
+  }
+}
+
+/* --- Print: hide button --- */
+@media print {
+  .gtt-btn {
+    display: none !important;
+  }
+}
+
+
+/* - Categories list - */
+.categories-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 8px;
+}
+
+.categories-list a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px;
+  background: var(--cat-bg);
+  color: var(--cat-text);
+  border: 1px solid var(--cat-border);
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+  min-height: 44px;
+  transition: background .15s;
+}
+
+.categories-list a:hover {
+  background: var(--cat-bg-hover);
+}
+
+.categories-list a:focus-visible {
+  outline: 2px solid var(--cat-focus);
+  outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+  .categories-list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+  }
+  .categories-list a {
+    justify-content: center;
+    text-align: center;
+    padding: 8px 10px;
+    font-size: 13px;
+    min-height: 40px;
+  }
+}
+
+
 /* Hero */
+
 
 .hero {
   background: var(--surface);
