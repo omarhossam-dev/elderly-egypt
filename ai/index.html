@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="مساعد أصحاب الوقار: اسأل سؤالك واحصل على مساعدة مبسطة باللهجة المصرية."
+  >
+
+  <meta name="theme-color" content="#f8f6ef">
+
+  <title>مساعد أصحاب الوقار 🤍</title>
+
+  <!-- Main project styles -->
+  <link rel="stylesheet" href="../styles.css">
+
+  <!-- AI page styles -->
+  <link rel="stylesheet" href="./ai.css">
+</head>
+
+<body>
+  <main class="ai-page">
+
+    <a class="ai-back-link" href="../index.html">
+      <span aria-hidden="true">←</span>
+      الرجوع للرئيسية
+    </a>
+
+    <section class="ai-hero">
+      <div class="ai-mascot" aria-hidden="true">🤍</div>
+
+      <p class="ai-eyebrow">مساعدك الشخصي</p>
+
+      <h1>مساعد أصحاب الوقار</h1>
+
+      <p class="ai-description">
+        عندك سؤال أو محتاج مساعدة؟
+        اكتب سؤالك أو اتكلم براحتك، وإحنا هنساعدك توصله
+        لمساعد ذكي يشرحلك ببساطة وبالخطوات.
+      </p>
+    </section>
+
+    <section class="ai-card" aria-labelledby="question-title">
+
+      <div class="ai-card-heading">
+        <span aria-hidden="true">💬</span>
+        <h2 id="question-title">تحب تسأل عن إيه؟</h2>
+      </div>
+
+      <label for="question" class="ai-label">
+        اكتب سؤالك هنا
+      </label>
+
+      <textarea
+        id="question"
+        rows="5"
+        maxlength="1500"
+        placeholder="مثلاً: إزاي أحفظ صورة من فيسبوك على الموبايل؟"
+        autocomplete="off"
+      ></textarea>
+
+      <div class="ai-input-footer">
+        <span id="char-count" aria-live="polite">0 / 1500</span>
+
+        <button
+          type="button"
+          id="voice-button"
+          class="ai-voice-button"
+          aria-label="استخدم الميكروفون للتحدث"
+        >
+          <span aria-hidden="true">🎙️</span>
+          <span id="voice-label">اتكلم بدل ما تكتب</span>
+        </button>
+      </div>
+
+      <p id="voice-status" class="ai-status" role="status"></p>
+
+      <div class="ai-examples">
+        <p>مش عارف تسأل إزاي؟ جرب مثال:</p>
+
+        <button type="button" class="ai-example">
+          إزاي أعمل حساب على فيسبوك؟
+        </button>
+
+        <button type="button" class="ai-example">
+          إزاي أبعت صورة على واتساب؟
+        </button>
+
+        <button type="button" class="ai-example">
+          إزاي أعرف إن الصفحة رسمية؟
+        </button>
+      </div>
+
+      <div class="ai-privacy">
+        <span class="ai-privacy-icon" aria-hidden="true">🔒</span>
+
+        <div>
+          <strong>خلي بالك من خصوصيتك</strong>
+          <p>
+            متكتبش كلمة السر أو رقم البطاقة أو أي بيانات شخصية.
+            سؤالك هيتبعت لخدمة ChatGPT الخارجية.
+          </p>
+        </div>
+      </div>
+
+      <button type="button" id="ask-button" class="ai-submit-button">
+        <span aria-hidden="true">✨</span>
+        ساعدني في الإجابة
+      </button>
+
+      <p id="form-status" class="ai-status" role="status"></p>
+
+    </section>
+
+    <section class="ai-notes">
+      <h2>🤍 نصيحة صغيرة</h2>
+
+      <p>
+        المساعد الذكي ممكن يغلط أحياناً.
+        اتأكد من المعلومات المهمة، خصوصاً الأمور الطبية
+        والمالية والقانونية، من الجهات الرسمية أو المتخصصين.
+      </p>
+    </section>
+
+    <footer class="ai-footer">
+      <p>صُمم بحب واهتمام من أجل أصحاب الوقار 🤍</p>
+    </footer>
+
+  </main>
+
+  <script src="./ai.js" defer></script>
+</body>
+</html>
