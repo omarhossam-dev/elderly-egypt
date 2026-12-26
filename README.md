@@ -12,7 +12,7 @@
 - 🆘 **Emergency Access:** Important emergency numbers with one-tap calling.
 - 🤖 **Simplified AI Assistant:** Users can type or speak naturally. The application prepares an optimized prompt and directs them to ChatGPT to receive simple Egyptian Arabic explanations and clear step-by-step instructions.
 - 🛡️ **Privacy Awareness:** Clear warnings about sharing sensitive information with external AI services.
-- ♿ **Accessible Design:** Large text, easy navigation, and mobile-first layouts.
+- ♿ **Accessible Design:** Large text, easy navigation, semantic HTML elemnts and mobile-first layouts.
 - 🌗 **Adaptive Theme:** Automatic light and dark themes.
 
 ## 🎯 Target Audience

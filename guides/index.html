@@ -64,19 +64,6 @@
     </section>
 
     <section class="guides-grid" aria-label="قائمة الإرشادات">
-
-      <article class="guide-card" data-search="فيسبوك صفحة رسمية توثيق علامة زرقاء">
-        <div class="guide-card-icon" aria-hidden="true">🛡️</div>
-        <div class="guide-card-content">
-          <span class="guide-category">الأمان والحماية</span>
-          <h3>إزاي تعرف الصفحة الرسمية على فيسبوك؟</h3>
-          <p>
-            اتعلم إزاي تفرق بين الصفحة الحقيقية والصفحات المزيفة.
-          </p>
-          <span class="coming-soon">قريباً 🤍</span>
-        </div>
-      </article>
-
       <article class="guide-card" data-search="فيسبوك حفظ منشور بوست مشاهدة لاحقا">
         <div class="guide-card-icon" aria-hidden="true">🔖</div>
         <div class="guide-card-content">
@@ -85,58 +72,9 @@
           <p>
             اتعلم تحفظ المنشورات المهمة وتوصل ليها وقت ما تحب.
           </p>
-          <span class="coming-soon">قريباً 🤍</span>
+          <a href="./save-facebook-post/index.html" style="display: block; width: 100%;">الذهاب للمنشور ↖</a>
         </div>
       </article>
-
-      <article class="guide-card" data-search="رسائل نصب احتيال روابط مشبوهة جوائز">
-        <div class="guide-card-icon" aria-hidden="true">🚨</div>
-        <div class="guide-card-content">
-          <span class="guide-category">الأمان والحماية</span>
-          <h3>إزاي تعرف إن الرسالة نصب؟</h3>
-          <p>
-            علامات بسيطة تساعدك تكتشف الرسائل والروابط المشبوهة.
-          </p>
-          <span class="coming-soon">قريباً 🤍</span>
-        </div>
-      </article>
-
-      <article class="guide-card" data-search="حماية حساب فيسبوك كلمة مرور خصوصية أمان">
-        <div class="guide-card-icon" aria-hidden="true">🔐</div>
-        <div class="guide-card-content">
-          <span class="guide-category">حماية الحساب</span>
-          <h3>إزاي تحمي حسابك على فيسبوك؟</h3>
-          <p>
-            خطوات سهلة تساعدك تحافظ على حسابك ومعلوماتك.
-          </p>
-          <span class="coming-soon">قريباً 🤍</span>
-        </div>
-      </article>
-
-      <article class="guide-card" data-search="بلاغ إبلاغ صفحة مزيفة فيسبوك">
-        <div class="guide-card-icon" aria-hidden="true">📢</div>
-        <div class="guide-card-content">
-          <span class="guide-category">الأمان والحماية</span>
-          <h3>إزاي تبلغ عن صفحة مزيفة؟</h3>
-          <p>
-            اتعلم إزاي تبلغ عن الصفحات اللي بتنتحل شخصية جهات تانية.
-          </p>
-          <span class="coming-soon">قريباً 🤍</span>
-        </div>
-      </article>
-
-      <article class="guide-card" data-search="موبايل هاتف صور تكبير خط إعدادات">
-        <div class="guide-card-icon" aria-hidden="true">📱</div>
-        <div class="guide-card-content">
-          <span class="guide-category">استخدام الموبايل</span>
-          <h3>إزاي تكبر الخط في الموبايل؟</h3>
-          <p>
-            خلي الكلام أوضح وأسهل للقراءة على شاشة موبايلك.
-          </p>
-          <span class="coming-soon">قريباً 🤍</span>
-        </div>
-      </article>
-
     </section>
 
     <section id="guides-empty" class="guides-empty" hidden>
@@ -149,10 +87,35 @@
 
   <footer class="site-footer">
     <p>صُنع بكل حب واحترام لأصحاب الوقار 🇪🇬🤍</p>
-    <p class="footer-small">
-      <a href="../index.html">العودة للصفحة الرئيسية</a>
-    </p>
+    <p class="footer-small">هدفنا نوصل المعلومة الصح لكل الناس.</p>
+    <a href="https://github.com/omarhossam-dev/elderly-egypt" target="_blank">كود الموقع (للمطورين)</a>
   </footer>
+
+  <!-- Go to Top button -->
+  <button
+    class="gtt-btn"
+    type="button"
+    aria-label="Scroll back to top of page"
+    title="Back to top"
+    data-gtt
+  >
+    <svg
+      class="gtt-btn__icon"
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      width="24"
+      height="24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
 
   <script>
     const search = document.getElementById("guide-search");
@@ -195,5 +158,6 @@
     status.textContent =
       `عدد الإرشادات المتاحة: ${cards.length}`;
   </script>
+  <script src="../go-to-top.js"></script>
 </body>
 </html>

@@ -344,6 +344,12 @@ const DATA = {
       name: 'الإسعاف',
       number: '123',
       keywords: ['الإسعاف', 'طوارئ', 'حالة مرضية'],
+    },
+    {
+      type: 'phone',
+      name: 'المطافي',
+      number: '180',
+      keywords: ['طوارئ', 'حريق'],
     }
   ],
 };
