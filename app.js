@@ -7,6 +7,48 @@ const DATA = {
       verified: true,
       keywords: ['التعليم', 'المدارس', 'الطلاب', 'الامتحانات'],
     },
+    {
+      name: 'وزارة الداخلية',
+      url: 'https://moi.gov.eg/',
+      facebook: 'https://www.facebook.com/MoiEgy/',
+      verified: true,
+      keywords: ["حكومة", "شرطة", "داخلية", 'امن']
+    },
+    {
+      name: 'وزارة الصحة و الإسكان',
+      url: 'https://www.mohp.gov.eg/',
+      facebook: 'https://www.facebook.com/egypt.mohp/',
+      verified: true,
+      keywords: ["حكومة", "صحة", "اسكان", "رعاية"]
+    },
+    {
+      name: 'وزارة الإتصالات و تكنولوجيا المعلومات',
+      url: 'https://mcit.gov.eg/ar',
+      facebook: 'https://www.facebook.com/MCITEgypt/',
+      verified: true,
+      keywords: ["حكومة", "معلومات", 'تكنولوجيا']
+    },
+    {
+      name: 'وزارة الخارجية والتعاون الدولي وشؤون المصريين بالخارج',
+      url: 'https://www.mfa.gov.eg/',
+      facebook: 'https://www.facebook.com/MFAEgypt/',
+      verified: true,
+      keywords: ["حكومة", "خارجية", 'مصريين', 'خارج']
+    },
+    {
+      name: 'وزارة التموين و التجارة الداخلية',
+      url: 'https://www.msit.gov.eg/',
+      facebook: 'https://www.facebook.com/msitgovegypt/',
+      verified: true,
+      keywords: ["حكومة", "تجارة", "داخلية", 'تموين']
+    },
+    {
+      name: 'وزارة المالية',
+      url: 'https://mof.gov.eg/',
+      facebook: 'https://www.facebook.com/MOF.Egypt/',
+      verified: true,
+      keywords: ["حكومة", "اقتصاد", 'مال']
+    },
   ],
   news: [
     {
@@ -252,6 +294,15 @@ const DATA = {
       ],
     },
   ],
+  civil: [
+    {
+      name: 'بوابة مصر الرقمية',
+      url: 'https://digital.gov.eg/',
+      facebook: 'https://www.facebook.com/DigitalEgyptGov/',
+      verified: true,
+      keywords: ['رقمي', 'احوال مدنية', 'بطاقة رقم قومي'],
+    },
+  ],
   services: [
     {
       name: 'وزارة الكهرباء والطاقة المتجددة',
@@ -260,32 +311,25 @@ const DATA = {
       verified: true,
       keywords: ['الكهرباء', 'الفواتير', 'العداد', 'انقطاع الكهرباء'],
     },
-  ],
-  health: [
     {
-      name: 'وزارة الصحة والسكان',
-      url: 'https://www.mohp.gov.eg/',
-      facebook: 'https://www.facebook.com/egypt.mohp/',
+      name: 'وزارة الإسكان و المرافق و المجتمعات العمرانية',
+      url: 'https://mhuc.gov.eg/',
+      facebook: 'https://www.facebook.com/EgyptianMinistryOfHousing/',
       verified: true,
-      keywords: ['الصحة', 'المستشفيات', 'العلاج', 'التطعيمات'],
+      keywords: ['عمران', 'منزل', 'اسكان'],
     },
-  ],
-  education: [
     {
-      name: 'وزارة التعليم العالي',
-      url: 'https://www.mohesr.gov.eg',
-      facebook: null,
-      verified: false,
-      keywords: ['الجامعات', 'التنسيق', 'الكليات', 'الطلاب'],
+      name: 'الشركة القابضة لمياة الشرب و الصرف الصحي',
+      url: 'https://www.hcww.com.eg/',
+      facebook: 'https://www.facebook.com/HCWWeg/',
+      verified: true,
+      keywords: ['ماء', 'صرف صحي'],
     },
-  ],
-  civil: [
     {
-      name: 'مصلحة الأحوال المدنية',
-      url: 'https://www.civil.gov.eg',
-      facebook: null,
-      verified: false,
-      keywords: ['بطاقة الرقم القومي', 'شهادة الميلاد', 'شهادة الوفاة'],
+      name: 'البوابة الإلكترونية لمنظومة الشكاوى الحكومية الموحدة',
+      url: 'https://shakwa.eg/',
+      verified: true,
+      keywords: ['شكوي'],
     },
   ],
   emergency: [
@@ -300,24 +344,14 @@ const DATA = {
       name: 'الإسعاف',
       number: '123',
       keywords: ['الإسعاف', 'طوارئ', 'حالة مرضية'],
-    },
-    {
-      type: 'link',
-      name: 'وزارة الداخلية',
-      url: 'https://www.moi.gov.eg',
-      facebook: null,
-      verified: false,
-      keywords: ['الداخلية', 'الشرطة', 'الخدمات الأمنية'],
-    },
+    }
   ],
 };
 
 const GROUPS = {
   gov: "الجهات الحكومية",
-  news: "قنوات الأخبار",
+  news: "قنوات الإعلام",
   services: "الخدمات والمرافق",
-  health: "الصحة",
-  education: "التعليم",
   civil: "الأحوال المدنية",
   emergency: "الأمان والطوارئ"
 };
